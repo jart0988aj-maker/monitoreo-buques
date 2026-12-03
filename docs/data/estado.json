@@ -1,73 +1,17 @@
 {
- "generado": "2026-12-02T18:11:58+00:00",
- "hoy": "2026-12-02",
+ "generado": "2026-12-03T19:59:01+00:00",
+ "hoy": "2026-12-03",
  "kpis": {
-  "embarques_activos": 57,
-  "buques_activos": 25,
-  "buques_en_mapa": 13,
-  "contenedores_transito": 101,
-  "buques_con_retraso": 1,
-  "retraso_mediano": 13,
+  "embarques_activos": 53,
+  "buques_activos": 23,
+  "buques_en_mapa": 12,
+  "contenedores_transito": 92,
+  "buques_con_retraso": 0,
+  "retraso_mediano": 0,
   "buques_con_riesgo": 7,
-  "buques_identificados": 13
+  "buques_identificados": 12
  },
  "activos": [
-  {
-   "buque": "MSC ALTAIR",
-   "pod": "MANZANILLO",
-   "eta": "2026-12-05",
-   "pol": "NHAVA SHEVA",
-   "origenes": [
-    "NHAVA SHEVA"
-   ],
-   "naviera": "MSC",
-   "etd": "2026-10-22",
-   "contenedores": 1,
-   "embarques": 1,
-   "imps": [
-    "IMP89691"
-   ],
-   "buques_iniciales": [],
-   "estado": "en tránsito",
-   "pronostico": "2026-12-18",
-   "retraso_dias": 13,
-   "nivel": "rojo",
-   "fecha_planta": "2026-12-25",
-   "metodo": "Posición y velocidad (AIS)",
-   "confianza": "media",
-   "transito_normal": 52,
-   "peor_caso": "2026-12-21",
-   "fecha_planta_peor": "2026-12-28",
-   "eta_historica": "2026-12-13",
-   "fecha_planta_historica": "2026-12-20",
-   "estado_puerto": null,
-   "esperado_historico": "2026-12-13",
-   "base_historico": "origen",
-   "riesgo_dias": 8,
-   "muestra_historico": 35,
-   "mmsi": "636015604",
-   "posicion": {
-    "buque": "MSC ALTAIR",
-    "mmsi": "636015604",
-    "lat": 44.4194,
-    "lon": 8.7807,
-    "sog": 0,
-    "cog": 123.9,
-    "nav": 5,
-    "hora": "2026-12-01T04:12:11+00:00",
-    "fuente": "B"
-   },
-   "eta_ais": {
-    "primer_eta_ais": "2026-11-19",
-    "primer_destino": "BEANR",
-    "primer_visto": "2026-11-20T17:16:22+00:00",
-    "eta_ais": "2026-12-01",
-    "destino": "ITSPE",
-    "imo": 9465277,
-    "calado": 13.2,
-    "ultimo_visto": "2026-11-29T03:17:49+00:00"
-   }
-  },
   {
    "buque": "MSC ISTANBUL",
    "pod": "MANZANILLO",
@@ -209,6 +153,62 @@
    "eta_ais": null
   },
   {
+   "buque": "MSC ALTAIR",
+   "pod": "MANZANILLO",
+   "eta": "2026-12-05",
+   "pol": "NHAVA SHEVA",
+   "origenes": [
+    "NHAVA SHEVA"
+   ],
+   "naviera": "MSC",
+   "etd": "2026-10-22",
+   "contenedores": 1,
+   "embarques": 1,
+   "imps": [
+    "IMP89691"
+   ],
+   "buques_iniciales": [],
+   "estado": "en tránsito",
+   "pronostico": "2026-12-05",
+   "retraso_dias": 0,
+   "nivel": "verde",
+   "fecha_planta": "2026-12-12",
+   "metodo": "ETA del reporte (sin señal AIS)",
+   "confianza": "sin AIS",
+   "transito_normal": 52,
+   "peor_caso": "2026-12-21",
+   "fecha_planta_peor": "2026-12-28",
+   "eta_historica": "2026-12-13",
+   "fecha_planta_historica": "2026-12-20",
+   "estado_puerto": null,
+   "esperado_historico": "2026-12-13",
+   "base_historico": "origen",
+   "riesgo_dias": 8,
+   "muestra_historico": 35,
+   "mmsi": "636015604",
+   "posicion": {
+    "buque": "MSC ALTAIR",
+    "mmsi": "636015604",
+    "lat": 44.4194,
+    "lon": 8.7807,
+    "sog": 0,
+    "cog": 123.9,
+    "nav": 5,
+    "hora": "2026-12-01T04:12:11+00:00",
+    "fuente": "B"
+   },
+   "eta_ais": {
+    "primer_eta_ais": "2026-11-19",
+    "primer_destino": "BEANR",
+    "primer_visto": "2026-11-20T17:16:22+00:00",
+    "eta_ais": "2026-12-01",
+    "destino": "ITSPE",
+    "imo": 9465277,
+    "calado": 13.2,
+    "ultimo_visto": "2026-11-29T03:17:49+00:00"
+   }
+  },
+  {
    "buque": "MONTEVIDEO EXPRESS",
    "pod": "MANZANILLO",
    "eta": "2026-11-30",
@@ -239,16 +239,16 @@
    "fecha_planta": "2026-12-07",
    "metodo": "ETA del reporte (sin señal AIS)",
    "confianza": "sin AIS",
-   "transito_normal": 28,
-   "peor_caso": "2026-12-13",
-   "fecha_planta_peor": "2026-12-20",
+   "transito_normal": 28.0,
+   "peor_caso": "2026-12-12",
+   "fecha_planta_peor": "2026-12-19",
    "eta_historica": "2026-12-05",
    "fecha_planta_historica": "2026-12-12",
    "estado_puerto": null,
    "esperado_historico": "2026-12-05",
    "base_historico": "ruta y naviera",
    "riesgo_dias": 5,
-   "muestra_historico": 129,
+   "muestra_historico": 130,
    "mmsi": "211112000",
    "posicion": {
     "buque": "MONTEVIDEO EXPRESS",
@@ -349,62 +349,6 @@
    "eta_ais": null
   },
   {
-   "buque": "ONE SIMPLICITY",
-   "pod": "MANZANILLO",
-   "eta": "2026-11-29",
-   "pol": "HONG KONG",
-   "origenes": [
-    "HONG KONG"
-   ],
-   "naviera": "ONE",
-   "etd": "2026-11-03",
-   "contenedores": 1,
-   "embarques": 1,
-   "imps": [
-    "IMP98012"
-   ],
-   "buques_iniciales": [],
-   "estado": "en tránsito",
-   "pronostico": "2026-11-29",
-   "retraso_dias": 0,
-   "nivel": "verde",
-   "fecha_planta": "2026-12-06",
-   "metodo": "ETA del reporte (sin señal AIS)",
-   "confianza": "sin AIS",
-   "transito_normal": 30,
-   "peor_caso": "2026-12-13",
-   "fecha_planta_peor": "2026-12-20",
-   "eta_historica": "2026-12-03",
-   "fecha_planta_historica": "2026-12-10",
-   "estado_puerto": null,
-   "esperado_historico": "2026-12-03",
-   "base_historico": "promedio general",
-   "riesgo_dias": 4,
-   "muestra_historico": 0,
-   "mmsi": "563342500",
-   "posicion": {
-    "buque": "ONE SIMPLICITY",
-    "mmsi": "563342500",
-    "lat": 22.1115,
-    "lon": 114.5544,
-    "sog": 13.4,
-    "cog": 88.9,
-    "nav": 0,
-    "hora": "2026-11-03T01:42:39+00:00",
-    "fuente": "B"
-   },
-   "eta_ais": {
-    "primer_eta_ais": "2026-11-01",
-    "primer_destino": "HKHKG",
-    "primer_visto": "2026-11-01T18:48:52+00:00",
-    "eta_ais": "2026-11-04",
-    "destino": "CNNGB",
-    "imo": 1023114,
-    "calado": 11.9,
-    "ultimo_visto": "2026-11-02T22:21:28+00:00"
-   }
-  },
-  {
    "buque": "UTE",
    "pod": "MANZANILLO",
    "eta": "2026-12-06",
@@ -469,7 +413,7 @@
    "fecha_planta": "2026-12-16",
    "metodo": "ETA del reporte (sin señal AIS)",
    "confianza": "sin AIS",
-   "transito_normal": 28,
+   "transito_normal": 28.0,
    "peor_caso": "2026-12-17",
    "fecha_planta_peor": "2026-12-24",
    "eta_historica": "2026-12-13",
@@ -478,7 +422,7 @@
    "esperado_historico": "2026-12-13",
    "base_historico": "ruta y naviera",
    "riesgo_dias": 4,
-   "muestra_historico": 121,
+   "muestra_historico": 122,
    "mmsi": "563251900",
    "posicion": {
     "buque": "ONE SPHERE",
@@ -541,108 +485,6 @@
    "mmsi": null,
    "posicion": null,
    "eta_ais": null
-  },
-  {
-   "buque": "MAERSK EMDEN",
-   "pod": "MANZANILLO",
-   "eta": "2026-11-29",
-   "pol": "SHANGHAI",
-   "origenes": [
-    "SHANGHAI"
-   ],
-   "naviera": "MAERSK",
-   "etd": "2026-10-30",
-   "contenedores": 6,
-   "embarques": 1,
-   "imps": [
-    "IMP94999"
-   ],
-   "buques_iniciales": [],
-   "estado": "en tránsito",
-   "pronostico": "2026-11-29",
-   "retraso_dias": 0,
-   "nivel": "verde",
-   "fecha_planta": "2026-12-06",
-   "metodo": "ETA del reporte (sin señal AIS)",
-   "confianza": "sin AIS",
-   "transito_normal": 22,
-   "peor_caso": "2026-11-30",
-   "fecha_planta_peor": "2026-12-07",
-   "eta_historica": "2026-11-29",
-   "fecha_planta_historica": "2026-12-06",
-   "estado_puerto": null,
-   "esperado_historico": "2026-11-21",
-   "base_historico": "origen",
-   "riesgo_dias": 0,
-   "muestra_historico": 869,
-   "mmsi": null,
-   "posicion": null,
-   "eta_ais": null
-  },
-  {
-   "buque": "ONE SAPPHIRE",
-   "pod": "MANZANILLO",
-   "eta": "2026-11-29",
-   "pol": "YANTIAN",
-   "origenes": [
-    "KAOHSIUNG",
-    "KEELUNG",
-    "TAICHUNG",
-    "YANTIAN"
-   ],
-   "naviera": "ONE",
-   "etd": "2026-10-31",
-   "contenedores": 9,
-   "embarques": 7,
-   "imps": [
-    "IMP88340",
-    "IMP92844",
-    "IMP92845",
-    "IMP93183",
-    "IMP93455",
-    "IMP95647",
-    "IMP95847"
-   ],
-   "buques_iniciales": [],
-   "estado": "en tránsito",
-   "pronostico": "2026-11-29",
-   "retraso_dias": 0,
-   "nivel": "verde",
-   "fecha_planta": "2026-12-06",
-   "metodo": "ETA del reporte (sin señal AIS)",
-   "confianza": "sin AIS",
-   "transito_normal": 28,
-   "peor_caso": "2026-12-06",
-   "fecha_planta_peor": "2026-12-13",
-   "eta_historica": "2026-11-29",
-   "fecha_planta_historica": "2026-12-06",
-   "estado_puerto": null,
-   "esperado_historico": "2026-11-28",
-   "base_historico": "ruta y naviera",
-   "riesgo_dias": 0,
-   "muestra_historico": 129,
-   "mmsi": "563262300",
-   "posicion": {
-    "buque": "ONE SAPPHIRE",
-    "mmsi": "563262300",
-    "lat": 25.3214,
-    "lon": 120.8093,
-    "sog": 17.3,
-    "cog": 66.1,
-    "nav": 0,
-    "hora": "2026-11-06T23:17:21+00:00",
-    "fuente": "B"
-   },
-   "eta_ais": {
-    "primer_eta_ais": "2026-11-04",
-    "primer_destino": "HKHKG",
-    "primer_visto": "2026-11-04T14:20:17+00:00",
-    "eta_ais": "2026-11-05",
-    "destino": "TWKEL",
-    "imo": 9976707,
-    "calado": 13.2,
-    "ultimo_visto": "2026-11-05T18:57:42+00:00"
-   }
   },
   {
    "buque": "EVER FORTUNE",
@@ -757,6 +599,69 @@
    }
   },
   {
+   "buque": "ONE SAPPHIRE",
+   "pod": "MANZANILLO",
+   "eta": "2026-12-01",
+   "pol": "YANTIAN",
+   "origenes": [
+    "KAOHSIUNG",
+    "KEELUNG",
+    "TAICHUNG",
+    "YANTIAN"
+   ],
+   "naviera": "ONE",
+   "etd": "2026-10-31",
+   "contenedores": 7,
+   "embarques": 5,
+   "imps": [
+    "IMP88340",
+    "IMP93183",
+    "IMP93455",
+    "IMP95647",
+    "IMP95847"
+   ],
+   "buques_iniciales": [],
+   "estado": "en tránsito",
+   "pronostico": "2026-12-01",
+   "retraso_dias": 0,
+   "nivel": "verde",
+   "fecha_planta": "2026-12-08",
+   "metodo": "ETA del reporte (sin señal AIS)",
+   "confianza": "sin AIS",
+   "transito_normal": 28.0,
+   "peor_caso": "2026-12-05",
+   "fecha_planta_peor": "2026-12-12",
+   "eta_historica": "2026-12-01",
+   "fecha_planta_historica": "2026-12-08",
+   "estado_puerto": null,
+   "esperado_historico": "2026-11-28",
+   "base_historico": "ruta y naviera",
+   "riesgo_dias": 0,
+   "muestra_historico": 130,
+   "mmsi": "563262300",
+   "posicion": {
+    "buque": "ONE SAPPHIRE",
+    "mmsi": "563262300",
+    "lat": 25.3214,
+    "lon": 120.8093,
+    "sog": 17.3,
+    "cog": 66.1,
+    "nav": 0,
+    "hora": "2026-11-06T23:17:21+00:00",
+    "fuente": "B"
+   },
+   "eta_ais": {
+    "primer_eta_ais": "2026-11-04",
+    "primer_destino": "HKHKG",
+    "primer_visto": "2026-11-04T14:20:17+00:00",
+    "eta_ais": "2026-11-05",
+    "destino": "TWKEL",
+    "imo": 9976707,
+    "calado": 13.2,
+    "ultimo_visto": "2026-11-05T18:57:42+00:00"
+   }
+  },
+  {
    "buque": "ONE SINCERITY",
    "pod": "MANZANILLO",
    "eta": "2026-12-03",
@@ -790,7 +695,7 @@
    "esperado_historico": "2026-11-24",
    "base_historico": "origen",
    "riesgo_dias": 0,
-   "muestra_historico": 427,
+   "muestra_historico": 429,
    "mmsi": null,
    "posicion": null,
    "eta_ais": null
@@ -1201,32 +1106,32 @@
  ],
  "congestion": [
   {
-   "puerto": "YANTIAN",
-   "fondeados": 6,
-   "atracados": 5,
-   "promedio_7d": 7.6,
-   "fecha": "2026-12-02T18:11:58+00:00",
-   "lecturas": 249,
-   "lat": 22.57,
-   "lon": 114.27
-  },
-  {
    "puerto": "SINGAPORE",
-   "fondeados": 5,
-   "atracados": 0,
+   "fondeados": 10,
+   "atracados": 2,
    "promedio_7d": 5.8,
-   "fecha": "2026-12-02T18:11:58+00:00",
-   "lecturas": 249,
+   "fecha": "2026-12-03T19:59:01+00:00",
+   "lecturas": 250,
    "lat": 1.26,
    "lon": 103.8
+  },
+  {
+   "puerto": "YANTIAN",
+   "fondeados": 6,
+   "atracados": 1,
+   "promedio_7d": 7.2,
+   "fecha": "2026-12-03T19:59:01+00:00",
+   "lecturas": 250,
+   "lat": 22.57,
+   "lon": 114.27
   },
   {
    "puerto": "MANZANILLO",
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-02T18:11:58+00:00",
-   "lecturas": 249,
+   "fecha": "2026-12-03T19:59:01+00:00",
+   "lecturas": 250,
    "lat": 19.06,
    "lon": -104.3
   },
@@ -1235,8 +1140,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-02T18:11:58+00:00",
-   "lecturas": 249,
+   "fecha": "2026-12-03T19:59:01+00:00",
+   "lecturas": 250,
    "lat": 17.93,
    "lon": -102.18
   },
@@ -1245,8 +1150,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-02T18:11:58+00:00",
-   "lecturas": 249,
+   "fecha": "2026-12-03T19:59:01+00:00",
+   "lecturas": 250,
    "lat": 30.63,
    "lon": 122.07
   },
@@ -1255,8 +1160,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-02T18:11:58+00:00",
-   "lecturas": 249,
+   "fecha": "2026-12-03T19:59:01+00:00",
+   "lecturas": 250,
    "lat": 29.93,
    "lon": 121.88
   },
@@ -1265,8 +1170,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-02T18:11:58+00:00",
-   "lecturas": 249,
+   "fecha": "2026-12-03T19:59:01+00:00",
+   "lecturas": 250,
    "lat": 36.02,
    "lon": 120.2
   },
@@ -1275,8 +1180,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-02T18:11:58+00:00",
-   "lecturas": 249,
+   "fecha": "2026-12-03T19:59:01+00:00",
+   "lecturas": 250,
    "lat": 34.74,
    "lon": 119.45
   },
@@ -1285,8 +1190,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-02T18:11:58+00:00",
-   "lecturas": 249,
+   "fecha": "2026-12-03T19:59:01+00:00",
+   "lecturas": 250,
    "lat": 35.08,
    "lon": 128.83
   },
@@ -1295,8 +1200,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-02T18:11:58+00:00",
-   "lecturas": 249,
+   "fecha": "2026-12-03T19:59:01+00:00",
+   "lecturas": 250,
    "lat": 25.15,
    "lon": 121.75
   },
@@ -1305,8 +1210,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-02T18:11:58+00:00",
-   "lecturas": 249,
+   "fecha": "2026-12-03T19:59:01+00:00",
+   "lecturas": 250,
    "lat": 22.56,
    "lon": 120.3
   },
@@ -1315,8 +1220,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-02T18:11:58+00:00",
-   "lecturas": 249,
+   "fecha": "2026-12-03T19:59:01+00:00",
+   "lecturas": 250,
    "lat": 10.45,
    "lon": 107.05
   },
@@ -1325,8 +1230,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-02T18:11:58+00:00",
-   "lecturas": 249,
+   "fecha": "2026-12-03T19:59:01+00:00",
+   "lecturas": 250,
    "lat": 20.75,
    "lon": 106.85
   }
@@ -1364,7 +1269,7 @@
     "p90": 28.6
    },
    "YANTIAN>MANZANILLO": {
-    "n": 427,
+    "n": 429,
     "mediana": 28,
     "p10": 25.0,
     "p90": 35.0
@@ -1510,8 +1415,8 @@
     "p90": 24.0
    },
    "YANTIAN>MANZANILLO>HAPAG LLOYD": {
-    "n": 121,
-    "mediana": 28,
+    "n": 122,
+    "mediana": 28.0,
     "p10": 27.0,
     "p90": 32.0
    },
@@ -1660,10 +1565,10 @@
     "p90": 18.4
    },
    "YANTIAN>MANZANILLO>ONE": {
-    "n": 129,
-    "mediana": 28,
+    "n": 130,
+    "mediana": 28.0,
     "p10": 26.0,
-    "p90": 35.8
+    "p90": 35.4
    },
    "SHANGHAI>MANZANILLO>CMA CGM": {
     "n": 4,
@@ -1890,8 +1795,8 @@
     "p90": 36.0
    },
    "HAPAG LLOYD": {
-    "n": 332,
-    "mediana": 27.0,
+    "n": 333,
+    "mediana": 27,
     "p10": 18.0,
     "p90": 37.0
    },
@@ -1902,10 +1807,10 @@
     "p90": 38.0
    },
    "ONE": {
-    "n": 565,
-    "mediana": 28,
+    "n": 566,
+    "mediana": 28.0,
     "p10": 20.0,
-    "p90": 46.6
+    "p90": 46.5
    },
    "MAERSK": {
     "n": 29,
@@ -2732,9 +2637,9 @@
     "p90": 26.6
    },
    "YANTIAN|2026-10": {
-    "n": 42,
+    "n": 44,
     "mediana": 29.0,
-    "p10": 23.1,
+    "p10": 23.3,
     "p90": 32.0
    },
    "HO CHI MINH|2026-10": {
@@ -2822,7 +2727,7 @@
     "p90": 25.0
    }
   },
-  "total_historico": 2185
+  "total_historico": 2187
  },
  "puertos": {
   "MANZANILLO": {
@@ -2879,66 +2784,62 @@
   }
  },
  "ultima_corrida": {
-  "inicio": "2026-12-02T18:07:57+00:00",
-  "fin": "2026-12-02T18:11:58+00:00",
+  "inicio": "2026-12-03T19:55:00+00:00",
+  "fin": "2026-12-03T19:59:01+00:00",
   "duracion_s": 240,
   "mensajes": {
-   "A": 3837,
-   "B": 2,
-   "C": 202
+   "A": 4984,
+   "B": 1,
+   "C": 280
   },
-  "buques_objetivo": 30,
+  "buques_objetivo": 28,
   "con_mmsi": 14,
-  "posiciones_nuevas": 1,
+  "posiciones_nuevas": 0,
   "errores": [
-   "A conexión (intento 1): TimeoutError()",
    "B conexión (intento 1): TimeoutError()",
-   "C conexión (intento 1): TimeoutError()",
-   "C conexión (intento 2): TimeoutError()",
-   "A conexión (intento 2): TimeoutError()",
    "B conexión (intento 2): TimeoutError()"
   ],
   "cobertura": {
-   "50,0": 1532,
-   "50,10": 316,
-   "40,-130": 221,
-   "40,0": 217,
-   "50,-10": 197,
-   "60,20": 162,
-   "30,20": 131,
+   "50,0": 1953,
+   "50,10": 475,
+   "40,0": 324,
+   "40,-10": 274,
+   "40,-130": 268,
+   "60,20": 191,
+   "50,-10": 174,
+   "30,20": 148,
    "0,-80": 102,
-   "0,100": 84,
-   "30,-10": 58,
-   "40,-10": 55,
-   "30,-120": 53,
-   "40,-80": 51,
-   "30,0": 48,
-   "40,20": 46,
-   "20,-90": 42,
-   "40,-90": 39,
-   "60,0": 38,
-   "30,130": 31,
-   "-30,-50": 30,
-   "40,10": 29,
-   "30,-130": 28,
-   "20,110": 27,
-   "30,30": 26,
-   "60,10": 22,
-   "30,-80": 20,
-   "-30,150": 17,
-   "50,20": 16,
-   "-40,10": 16,
-   "-10,110": 14,
-   "20,-100": 13,
-   "-40,110": 12,
-   "-40,150": 12,
-   "-30,30": 11,
-   "-10,100": 9,
-   "10,-70": 8,
-   "20,-160": 8,
-   "30,-20": 8,
-   "30,-90": 6,
-   "40,-70": 6
+   "30,-120": 79,
+   "0,100": 76,
+   "20,-90": 69,
+   "40,10": 69,
+   "40,-80": 67,
+   "30,-10": 65,
+   "30,0": 53,
+   "40,-90": 50,
+   "60,0": 42,
+   "30,-130": 36,
+   "-30,-50": 32,
+   "30,30": 32,
+   "40,20": 31,
+   "20,-100": 30,
+   "30,130": 29,
+   "60,10": 24,
+   "-40,10": 22,
+   "-30,150": 22,
+   "30,-80": 21,
+   "-40,150": 20,
+   "20,-20": 18,
+   "20,110": 18,
+   "-30,30": 15,
+   "-40,110": 13,
+   "30,-100": 12,
+   "-10,110": 11,
+   "50,20": 10,
+   "20,-160": 10,
+   "30,140": 9,
+   "40,-60": 8,
+   "30,-90": 7
   }
  }
 }
