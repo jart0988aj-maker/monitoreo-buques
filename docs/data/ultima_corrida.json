@@ -1,10 +1,10 @@
 {
- "inicio": "2026-12-04T19:24:27+00:00",
- "fin": "2026-12-04T19:28:27+00:00",
+ "inicio": "2026-12-05T02:01:38+00:00",
+ "fin": "2026-12-05T02:02:53+00:00",
  "duracion_s": 240,
  "mensajes": {
   "A": 0,
-  "B": 1,
+  "B": 0,
   "C": 0
  },
  "buques_objetivo": 26,
@@ -12,12 +12,14 @@
  "posiciones_nuevas": 0,
  "errores": [
   "B conexión (intento 1): TimeoutError()",
-  "C conexión (intento 1): TimeoutError()",
   "A conexión (intento 1): TimeoutError()",
-  "C conexión (intento 2): TimeoutError()",
+  "C conexión (intento 1): TimeoutError()",
+  "B conexión (intento 2): TimeoutError()",
   "A conexión (intento 2): TimeoutError()",
-  "C conexión (intento 3): TimeoutError()",
-  "A conexión (intento 3): TimeoutError()"
+  "C conexión (intento 2): TimeoutError()",
+  "B conexión (intento 3): TimeoutError()",
+  "A conexión (intento 3): TimeoutError()",
+  "C conexión (intento 3): TimeoutError()"
  ],
  "cobertura": {}
 }

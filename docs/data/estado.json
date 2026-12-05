@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T19:28:28+00:00",
+ "generado": "2026-12-05T02:02:53+00:00",
  "hoy": "2026-12-04",
  "kpis": {
   "embarques_activos": 41,
@@ -994,8 +994,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-04T19:28:27+00:00",
-   "lecturas": 252,
+   "fecha": "2026-12-05T02:02:53+00:00",
+   "lecturas": 253,
    "lat": 19.06,
    "lon": -104.3
   },
@@ -1004,8 +1004,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-04T19:28:27+00:00",
-   "lecturas": 252,
+   "fecha": "2026-12-05T02:02:53+00:00",
+   "lecturas": 253,
    "lat": 17.93,
    "lon": -102.18
   },
@@ -1014,8 +1014,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-04T19:28:27+00:00",
-   "lecturas": 252,
+   "fecha": "2026-12-05T02:02:53+00:00",
+   "lecturas": 253,
    "lat": 30.63,
    "lon": 122.07
   },
@@ -1024,8 +1024,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-04T19:28:27+00:00",
-   "lecturas": 252,
+   "fecha": "2026-12-05T02:02:53+00:00",
+   "lecturas": 253,
    "lat": 29.93,
    "lon": 121.88
   },
@@ -1033,9 +1033,9 @@
    "puerto": "YANTIAN",
    "fondeados": 0,
    "atracados": 0,
-   "promedio_7d": 7.1,
-   "fecha": "2026-12-04T19:28:27+00:00",
-   "lecturas": 252,
+   "promedio_7d": 6.6,
+   "fecha": "2026-12-05T02:02:53+00:00",
+   "lecturas": 253,
    "lat": 22.57,
    "lon": 114.27
   },
@@ -1044,8 +1044,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-04T19:28:27+00:00",
-   "lecturas": 252,
+   "fecha": "2026-12-05T02:02:53+00:00",
+   "lecturas": 253,
    "lat": 36.02,
    "lon": 120.2
   },
@@ -1054,8 +1054,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-04T19:28:27+00:00",
-   "lecturas": 252,
+   "fecha": "2026-12-05T02:02:53+00:00",
+   "lecturas": 253,
    "lat": 34.74,
    "lon": 119.45
   },
@@ -1064,8 +1064,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-04T19:28:27+00:00",
-   "lecturas": 252,
+   "fecha": "2026-12-05T02:02:53+00:00",
+   "lecturas": 253,
    "lat": 35.08,
    "lon": 128.83
   },
@@ -1074,8 +1074,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-04T19:28:27+00:00",
-   "lecturas": 252,
+   "fecha": "2026-12-05T02:02:53+00:00",
+   "lecturas": 253,
    "lat": 25.15,
    "lon": 121.75
   },
@@ -1084,8 +1084,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-04T19:28:27+00:00",
-   "lecturas": 252,
+   "fecha": "2026-12-05T02:02:53+00:00",
+   "lecturas": 253,
    "lat": 22.56,
    "lon": 120.3
   },
@@ -1094,8 +1094,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-04T19:28:27+00:00",
-   "lecturas": 252,
+   "fecha": "2026-12-05T02:02:53+00:00",
+   "lecturas": 253,
    "lat": 10.45,
    "lon": 107.05
   },
@@ -1104,8 +1104,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-04T19:28:27+00:00",
-   "lecturas": 252,
+   "fecha": "2026-12-05T02:02:53+00:00",
+   "lecturas": 253,
    "lat": 20.75,
    "lon": 106.85
   },
@@ -1113,9 +1113,9 @@
    "puerto": "SINGAPORE",
    "fondeados": 0,
    "atracados": 0,
-   "promedio_7d": 5.6,
-   "fecha": "2026-12-04T19:28:27+00:00",
-   "lecturas": 252,
+   "promedio_7d": 5.3,
+   "fecha": "2026-12-05T02:02:53+00:00",
+   "lecturas": 253,
    "lat": 1.26,
    "lon": 103.8
   }
@@ -2668,12 +2668,12 @@
   }
  },
  "ultima_corrida": {
-  "inicio": "2026-12-04T19:24:27+00:00",
-  "fin": "2026-12-04T19:28:27+00:00",
+  "inicio": "2026-12-05T02:01:38+00:00",
+  "fin": "2026-12-05T02:02:53+00:00",
   "duracion_s": 240,
   "mensajes": {
    "A": 0,
-   "B": 1,
+   "B": 0,
    "C": 0
   },
   "buques_objetivo": 26,
@@ -2681,12 +2681,14 @@
   "posiciones_nuevas": 0,
   "errores": [
    "B conexión (intento 1): TimeoutError()",
-   "C conexión (intento 1): TimeoutError()",
    "A conexión (intento 1): TimeoutError()",
-   "C conexión (intento 2): TimeoutError()",
+   "C conexión (intento 1): TimeoutError()",
+   "B conexión (intento 2): TimeoutError()",
    "A conexión (intento 2): TimeoutError()",
-   "C conexión (intento 3): TimeoutError()",
-   "A conexión (intento 3): TimeoutError()"
+   "C conexión (intento 2): TimeoutError()",
+   "B conexión (intento 3): TimeoutError()",
+   "A conexión (intento 3): TimeoutError()",
+   "C conexión (intento 3): TimeoutError()"
   ],
   "cobertura": {}
  }
