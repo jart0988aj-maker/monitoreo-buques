@@ -278,5 +278,15 @@
   "imo": 9339662,
   "calado": 13.7,
   "ultimo_visto": "2026-11-28T07:38:41+00:00"
+ },
+ "UTE": {
+  "primer_eta_ais": "2026-12-04",
+  "primer_destino": "GBBRK",
+  "primer_visto": "2026-12-06T17:51:42+00:00",
+  "eta_ais": "2026-12-04",
+  "destino": "GBBRK",
+  "imo": 9433339,
+  "calado": 6.6,
+  "ultimo_visto": "2026-12-06T17:51:42+00:00"
  }
 }

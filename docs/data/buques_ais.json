@@ -246,5 +246,12 @@
   "nombre_ais": "ONE COMPETENCE",
   "metodo": "exacto",
   "desde": "2026-11-28T07:38:32.905742+00:00"
+ },
+ "UTE": {
+  "mmsi": "304612000",
+  "imo": 9433339,
+  "nombre_ais": "UTE",
+  "metodo": "exacto",
+  "desde": "2026-12-06T17:47:53.446464+00:00"
  }
 }
