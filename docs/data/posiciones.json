@@ -57,13 +57,13 @@
  "SPYROS V": {
   "buque": "SPYROS V",
   "mmsi": "215726000",
-  "lat": 1.1811,
-  "lon": 103.8304,
-  "sog": 10.1,
-  "cog": 68.5,
-  "nav": 4,
-  "hora": "2026-11-20T00:54:27+00:00",
-  "fuente": "C"
+  "lat": 1.2516,
+  "lon": 103.9208,
+  "sog": null,
+  "cog": null,
+  "nav": null,
+  "hora": "2026-12-10T08:13:25+00:00",
+  "fuente": "A"
  },
  "WILHELMSHAVEN EXPRESS": {
   "buque": "WILHELMSHAVEN EXPRESS",
@@ -277,12 +277,12 @@
  "EVER OUTDO": {
   "buque": "EVER OUTDO",
   "mmsi": "636021669",
-  "lat": 22.3383,
-  "lon": 114.1242,
+  "lat": 22.334,
+  "lon": 114.1246,
   "sog": 0,
-  "cog": 30.2,
+  "cog": 247.1,
   "nav": 5,
-  "hora": "2026-11-14T06:58:20+00:00",
+  "hora": "2026-12-10T08:15:12+00:00",
   "fuente": "C"
  },
  "EVER FOCUS": {
