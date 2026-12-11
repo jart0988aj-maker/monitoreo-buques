@@ -2,13 +2,13 @@
  "TS MUMBAI": {
   "buque": "TS MUMBAI",
   "mmsi": "538011207",
-  "lat": -26.549,
-  "lon": 153.4775,
-  "sog": 16,
-  "cog": 64.1,
-  "nav": 0,
-  "hora": "2026-11-01T08:52:04+00:00",
-  "fuente": "B"
+  "lat": -38.0748,
+  "lon": 144.9204,
+  "sog": null,
+  "cog": null,
+  "nav": null,
+  "hora": "2026-12-11T01:59:21+00:00",
+  "fuente": "A"
  },
  "YM CELEBRITY": {
   "buque": "YM CELEBRITY",
@@ -101,12 +101,12 @@
  "MSC CORNELI": {
   "buque": "MSC CORNELI",
   "mmsi": "636017514",
-  "lat": 44.6689,
-  "lon": -63.627,
+  "lat": 45.575,
+  "lon": -73.5098,
   "sog": null,
   "cog": null,
   "nav": null,
-  "hora": "2026-12-05T18:55:41+00:00",
+  "hora": "2026-12-11T02:00:19+00:00",
   "fuente": "A"
  },
  "EVER LOADING": {
@@ -398,12 +398,12 @@
  "UTE": {
   "buque": "UTE",
   "mmsi": "304612000",
-  "lat": 53.4032,
-  "lon": -3.0436,
+  "lat": 53.4035,
+  "lon": -3.0452,
   "sog": 0,
-  "cog": 182.5,
+  "cog": 287.2,
   "nav": 0,
-  "hora": "2026-12-09T18:51:51+00:00",
+  "hora": "2026-12-11T02:00:30+00:00",
   "fuente": "B"
  }
 }

@@ -3,11 +3,11 @@
   "primer_eta_ais": "2026-10-30",
   "primer_destino": "AUBNE",
   "primer_visto": "2026-10-31T01:57:50+00:00",
-  "eta_ais": "2026-11-12",
-  "destino": "TWKHH",
+  "eta_ais": "2026-12-13",
+  "destino": "AUSYD",
   "imo": 9937543,
-  "calado": 11.1,
-  "ultimo_visto": "2026-11-01T08:52:10+00:00"
+  "calado": 12.7,
+  "ultimo_visto": "2026-12-11T02:00:46+00:00"
  },
  "WAN HAI A06": {
   "primer_eta_ais": "2026-10-31",
@@ -63,11 +63,11 @@
   "primer_eta_ais": "2026-11-01",
   "primer_destino": "FELIXSTOWE",
   "primer_visto": "2026-11-01T20:40:24+00:00",
-  "eta_ais": "2026-12-05",
-  "destino": "CAHAL",
+  "eta_ais": "2026-12-09",
+  "destino": "CAMTR",
   "imo": 9426817,
-  "calado": 12.7,
-  "ultimo_visto": "2026-12-05T18:58:50+00:00"
+  "calado": 10.2,
+  "ultimo_visto": "2026-12-11T02:00:46+00:00"
  },
  "EVER LOADING": {
   "primer_eta_ais": "2026-11-02",
@@ -287,7 +287,7 @@
   "destino": "GBBRK",
   "imo": 9433339,
   "calado": 6.6,
-  "ultimo_visto": "2026-12-08T19:49:14+00:00"
+  "ultimo_visto": "2026-12-11T02:00:46+00:00"
  },
  "EVER FEAT": {
   "primer_eta_ais": null,
