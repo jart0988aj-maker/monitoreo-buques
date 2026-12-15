@@ -283,11 +283,11 @@
   "primer_eta_ais": "2026-12-04",
   "primer_destino": "GBBRK",
   "primer_visto": "2026-12-06T17:51:42+00:00",
-  "eta_ais": "2026-12-04",
-  "destino": "GBBRK",
+  "eta_ais": "2026-12-16",
+  "destino": "GBHTP",
   "imo": 9433339,
-  "calado": 6.6,
-  "ultimo_visto": "2026-12-11T02:00:46+00:00"
+  "calado": 4,
+  "ultimo_visto": "2026-12-15T17:03:29+00:00"
  },
  "EVER FEAT": {
   "primer_eta_ais": null,
