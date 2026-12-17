@@ -112,13 +112,13 @@
  "EVER LOADING": {
   "buque": "EVER LOADING",
   "mmsi": "235102681",
-  "lat": 22.1808,
-  "lon": 114.4492,
-  "sog": 9.8,
-  "cog": 57.9,
-  "nav": 0,
-  "hora": "2026-11-04T08:36:28+00:00",
-  "fuente": "C"
+  "lat": 8.9246,
+  "lon": -79.5509,
+  "sog": null,
+  "cog": null,
+  "nav": null,
+  "hora": "2026-12-17T14:20:18+00:00",
+  "fuente": "A"
  },
  "MSC DANIELA": {
   "buque": "MSC DANIELA",
@@ -398,12 +398,12 @@
  "UTE": {
   "buque": "UTE",
   "mmsi": "304612000",
-  "lat": 54.6976,
+  "lat": 54.6975,
   "lon": -1.1942,
   "sog": null,
   "cog": null,
   "nav": null,
-  "hora": "2026-12-17T07:10:54+00:00",
+  "hora": "2026-12-17T14:16:53+00:00",
   "fuente": "A"
  }
 }
