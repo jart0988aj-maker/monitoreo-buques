@@ -167,13 +167,13 @@
  "BAL ATHENA": {
   "buque": "BAL ATHENA",
   "mmsi": "563336600",
-  "lat": 33.7324,
-  "lon": -118.2477,
-  "sog": 0,
-  "cog": 28,
-  "nav": 5,
-  "hora": "2026-12-02T18:09:14+00:00",
-  "fuente": "B"
+  "lat": 22.1871,
+  "lon": 114.1613,
+  "sog": null,
+  "cog": null,
+  "nav": null,
+  "hora": "2026-12-20T21:30:19+00:00",
+  "fuente": "A"
  },
  "MSC MAYA": {
   "buque": "MSC MAYA",
@@ -403,7 +403,7 @@
   "sog": null,
   "cog": null,
   "nav": null,
-  "hora": "2026-12-18T23:34:56+00:00",
+  "hora": "2026-12-20T21:29:00+00:00",
   "fuente": "A"
  }
 }

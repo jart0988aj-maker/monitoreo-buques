@@ -113,11 +113,11 @@
   "primer_eta_ais": "2026-11-05",
   "primer_destino": "VNSGN > HKHKG",
   "primer_visto": "2026-11-05T18:57:42+00:00",
-  "eta_ais": "2026-12-16",
-  "destino": "USLSA > CNYTN",
+  "eta_ais": "2026-12-20",
+  "destino": "CNDCB > HKHKG",
   "imo": 1075909,
-  "calado": 15.3,
-  "ultimo_visto": "2026-11-29T12:33:32+00:00"
+  "calado": 10.9,
+  "ultimo_visto": "2026-12-20T21:31:28+00:00"
  },
  "MSC MAYA": {
   "primer_eta_ais": "2026-11-11",
@@ -287,7 +287,7 @@
   "destino": "GBHTP",
   "imo": 9433339,
   "calado": 4,
-  "ultimo_visto": "2026-12-18T23:38:50+00:00"
+  "ultimo_visto": "2026-12-20T21:31:28+00:00"
  },
  "EVER FEAT": {
   "primer_eta_ais": null,
