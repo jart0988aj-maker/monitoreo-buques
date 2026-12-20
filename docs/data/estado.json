@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T00:52:34+00:00",
- "hoy": "2026-12-19",
+ "generado": "2026-12-20T06:11:34+00:00",
+ "hoy": "2026-12-20",
  "kpis": {
   "embarques_activos": 5,
   "buques_activos": 5,
@@ -119,7 +119,7 @@
    "fecha_planta": "2026-12-26",
    "metodo": "ETA del reporte (sin señal AIS)",
    "confianza": "sin AIS",
-   "transito_normal": 52,
+   "transito_normal": 52.0,
    "peor_caso": "2026-12-19",
    "fecha_planta_peor": "2026-12-26",
    "eta_historica": "2026-12-19",
@@ -128,7 +128,7 @@
    "esperado_historico": "2026-11-29",
    "base_historico": "ruta y naviera",
    "riesgo_dias": 0,
-   "muestra_historico": 31,
+   "muestra_historico": 32,
    "mmsi": null,
    "posicion": null,
    "eta_ais": null
@@ -156,7 +156,7 @@
    "fecha_planta": "2027-01-14",
    "metodo": "ETA del reporte (sin señal AIS)",
    "confianza": "sin AIS",
-   "transito_normal": 52,
+   "transito_normal": 52.0,
    "peor_caso": "2027-01-07",
    "fecha_planta_peor": "2027-01-14",
    "eta_historica": "2027-01-07",
@@ -165,7 +165,7 @@
    "esperado_historico": "2026-12-24",
    "base_historico": "ruta y naviera",
    "riesgo_dias": 0,
-   "muestra_historico": 31,
+   "muestra_historico": 32,
    "mmsi": null,
    "posicion": null,
    "eta_ais": null
@@ -193,7 +193,7 @@
    "fecha_planta": "2027-01-14",
    "metodo": "ETA del reporte (sin señal AIS)",
    "confianza": "sin AIS",
-   "transito_normal": 52,
+   "transito_normal": 52.0,
    "peor_caso": "2027-01-07",
    "fecha_planta_peor": "2027-01-14",
    "eta_historica": "2027-01-07",
@@ -202,7 +202,7 @@
    "esperado_historico": "2026-12-28",
    "base_historico": "ruta y naviera",
    "riesgo_dias": 0,
-   "muestra_historico": 31,
+   "muestra_historico": 32,
    "mmsi": null,
    "posicion": null,
    "eta_ais": null
@@ -210,12 +210,32 @@
  ],
  "congestion": [
   {
+   "puerto": "YANTIAN",
+   "fondeados": 11,
+   "atracados": 2,
+   "promedio_7d": 10.5,
+   "fecha": "2026-12-20T06:11:34+00:00",
+   "lecturas": 293,
+   "lat": 22.57,
+   "lon": 114.27
+  },
+  {
+   "puerto": "SINGAPORE",
+   "fondeados": 3,
+   "atracados": 0,
+   "promedio_7d": 5.7,
+   "fecha": "2026-12-20T06:11:34+00:00",
+   "lecturas": 293,
+   "lat": 1.26,
+   "lon": 103.8
+  },
+  {
    "puerto": "MANZANILLO",
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-20T00:52:34+00:00",
-   "lecturas": 292,
+   "fecha": "2026-12-20T06:11:34+00:00",
+   "lecturas": 293,
    "lat": 19.06,
    "lon": -104.3
   },
@@ -224,8 +244,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-20T00:52:34+00:00",
-   "lecturas": 292,
+   "fecha": "2026-12-20T06:11:34+00:00",
+   "lecturas": 293,
    "lat": 17.93,
    "lon": -102.18
   },
@@ -234,8 +254,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-20T00:52:34+00:00",
-   "lecturas": 292,
+   "fecha": "2026-12-20T06:11:34+00:00",
+   "lecturas": 293,
    "lat": 30.63,
    "lon": 122.07
   },
@@ -244,28 +264,18 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-20T00:52:34+00:00",
-   "lecturas": 292,
+   "fecha": "2026-12-20T06:11:34+00:00",
+   "lecturas": 293,
    "lat": 29.93,
    "lon": 121.88
-  },
-  {
-   "puerto": "YANTIAN",
-   "fondeados": 0,
-   "atracados": 0,
-   "promedio_7d": 10.4,
-   "fecha": "2026-12-20T00:52:34+00:00",
-   "lecturas": 292,
-   "lat": 22.57,
-   "lon": 114.27
   },
   {
    "puerto": "QINGDAO",
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-20T00:52:34+00:00",
-   "lecturas": 292,
+   "fecha": "2026-12-20T06:11:34+00:00",
+   "lecturas": 293,
    "lat": 36.02,
    "lon": 120.2
   },
@@ -274,8 +284,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-20T00:52:34+00:00",
-   "lecturas": 292,
+   "fecha": "2026-12-20T06:11:34+00:00",
+   "lecturas": 293,
    "lat": 34.74,
    "lon": 119.45
   },
@@ -284,8 +294,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-20T00:52:34+00:00",
-   "lecturas": 292,
+   "fecha": "2026-12-20T06:11:34+00:00",
+   "lecturas": 293,
    "lat": 35.08,
    "lon": 128.83
   },
@@ -294,8 +304,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-20T00:52:34+00:00",
-   "lecturas": 292,
+   "fecha": "2026-12-20T06:11:34+00:00",
+   "lecturas": 293,
    "lat": 25.15,
    "lon": 121.75
   },
@@ -304,8 +314,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-20T00:52:34+00:00",
-   "lecturas": 292,
+   "fecha": "2026-12-20T06:11:34+00:00",
+   "lecturas": 293,
    "lat": 22.56,
    "lon": 120.3
   },
@@ -314,8 +324,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-20T00:52:34+00:00",
-   "lecturas": 292,
+   "fecha": "2026-12-20T06:11:34+00:00",
+   "lecturas": 293,
    "lat": 10.45,
    "lon": 107.05
   },
@@ -324,20 +334,10 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2026-12-20T00:52:34+00:00",
-   "lecturas": 292,
+   "fecha": "2026-12-20T06:11:34+00:00",
+   "lecturas": 293,
    "lat": 20.75,
    "lon": 106.85
-  },
-  {
-   "puerto": "SINGAPORE",
-   "fondeados": 0,
-   "atracados": 0,
-   "promedio_7d": 5.9,
-   "fecha": "2026-12-20T00:52:34+00:00",
-   "lecturas": 292,
-   "lat": 1.26,
-   "lon": 103.8
   }
  ],
  "estadisticas": {
@@ -379,10 +379,10 @@
     "p90": 35.0
    },
    "NHAVA SHEVA>MANZANILLO": {
-    "n": 36,
-    "mediana": 51.5,
-    "p10": 37.5,
-    "p90": 59.5
+    "n": 37,
+    "mediana": 52,
+    "p10": 37.6,
+    "p90": 60.4
    },
    "PIPAVAV>MANZANILLO": {
     "n": 16,
@@ -531,10 +531,10 @@
     "p90": 32.0
    },
    "NHAVA SHEVA>MANZANILLO>ONE": {
-    "n": 31,
-    "mediana": 52,
-    "p10": 37.0,
-    "p90": 60.0
+    "n": 32,
+    "mediana": 52.0,
+    "p10": 37.5,
+    "p90": 60.9
    },
    "YANTIAN>MANZANILLO>EVERGREEN": {
     "n": 131,
@@ -923,10 +923,10 @@
     "p90": 38.0
    },
    "ONE": {
-    "n": 575,
-    "mediana": 28,
-    "p10": 20.4,
-    "p90": 46.0
+    "n": 576,
+    "mediana": 28.0,
+    "p10": 20.5,
+    "p90": 46.5
    },
    "MAERSK": {
     "n": 33,
@@ -1776,6 +1776,12 @@
     "p10": 13.4,
     "p90": 31.3
    },
+   "NHAVA SHEVA|2026-10": {
+    "n": 3,
+    "mediana": 53,
+    "p10": 45.8,
+    "p90": 68.2
+   },
    "KAOHSIUNG|2026-10": {
     "n": 5,
     "mediana": 24,
@@ -1855,7 +1861,7 @@
     "p90": 32.0
    }
   },
-  "total_historico": 2215
+  "total_historico": 2216
  },
  "puertos": {
   "MANZANILLO": {
@@ -1912,32 +1918,59 @@
   }
  },
  "ultima_corrida": {
-  "inicio": "2026-12-20T00:48:33+00:00",
-  "fin": "2026-12-20T00:52:34+00:00",
+  "inicio": "2026-12-20T06:07:33+00:00",
+  "fin": "2026-12-20T06:11:34+00:00",
   "duracion_s": 240,
   "mensajes": {
-   "A": 2131,
+   "A": 5656,
    "B": 1,
-   "C": 1
+   "C": 236
   },
   "buques_objetivo": 6,
   "con_mmsi": 1,
   "posiciones_nuevas": 0,
   "errores": [],
   "cobertura": {
-   "60,0": 618,
-   "60,10": 518,
-   "50,0": 326,
-   "60,20": 294,
-   "50,20": 155,
-   "50,10": 95,
-   "70,20": 84,
-   "70,10": 14,
-   "50,30": 9,
-   "70,30": 7,
-   "60,30": 5,
-   "50,-10": 4,
-   "50,-20": 1
+   "50,0": 2309,
+   "50,10": 605,
+   "40,0": 407,
+   "40,-130": 271,
+   "60,20": 227,
+   "50,-10": 195,
+   "30,20": 161,
+   "40,-10": 105,
+   "60,0": 104,
+   "60,10": 101,
+   "0,-80": 88,
+   "30,-120": 76,
+   "30,-10": 68,
+   "-30,-50": 68,
+   "50,20": 66,
+   "20,-90": 61,
+   "40,20": 58,
+   "40,-80": 54,
+   "30,0": 54,
+   "40,10": 53,
+   "30,-80": 53,
+   "30,30": 43,
+   "30,-130": 32,
+   "30,130": 31,
+   "20,110": 29,
+   "-40,-70": 27,
+   "-40,10": 24,
+   "-30,150": 23,
+   "20,-100": 19,
+   "30,-90": 17,
+   "-40,150": 17,
+   "0,100": 17,
+   "-10,100": 17,
+   "-30,30": 15,
+   "70,20": 14,
+   "-40,140": 11,
+   "30,-100": 11,
+   "-40,110": 11,
+   "20,-20": 11,
+   "-40,170": 11
   }
  }
 }
