@@ -253,5 +253,12 @@
   "nombre_ais": "UTE",
   "metodo": "exacto",
   "desde": "2026-12-06T17:47:53.446464+00:00"
+ },
+ "X-PRESS PYXIS": {
+  "mmsi": "563225800",
+  "imo": null,
+  "nombre_ais": "X-PRESS PYXIS",
+  "metodo": "exacto",
+  "desde": "2026-12-21T00:41:31.219047+00:00"
  }
 }

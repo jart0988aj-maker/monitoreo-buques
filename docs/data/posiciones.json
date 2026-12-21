@@ -168,12 +168,12 @@
   "buque": "BAL ATHENA",
   "mmsi": "563336600",
   "lat": 22.1871,
-  "lon": 114.1613,
-  "sog": null,
-  "cog": null,
-  "nav": null,
-  "hora": "2026-12-20T21:30:19+00:00",
-  "fuente": "A"
+  "lon": 114.1595,
+  "sog": 0,
+  "cog": 21.9,
+  "nav": 1,
+  "hora": "2026-12-21T00:42:04+00:00",
+  "fuente": "C"
  },
  "MSC MAYA": {
   "buque": "MSC MAYA",
@@ -405,5 +405,16 @@
   "nav": null,
   "hora": "2026-12-20T21:29:00+00:00",
   "fuente": "A"
+ },
+ "X-PRESS PYXIS": {
+  "buque": "X-PRESS PYXIS",
+  "mmsi": "563225800",
+  "lat": 1.1799,
+  "lon": 103.6195,
+  "sog": 15.7,
+  "cog": 275.4,
+  "nav": 0,
+  "hora": "2026-12-21T00:41:28+00:00",
+  "fuente": "C"
  }
 }
