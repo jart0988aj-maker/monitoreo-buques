@@ -263,11 +263,11 @@
   "primer_eta_ais": null,
   "primer_destino": "KRPUS-PANAMA COLON",
   "primer_visto": "2026-11-25T03:03:38+00:00",
-  "eta_ais": null,
-  "destino": "KRPUS-PANAMA COLON",
+  "eta_ais": "2026-12-22",
+  "destino": "BRSSZ",
   "imo": 9962562,
-  "calado": 14.5,
-  "ultimo_visto": "2026-11-25T03:03:38+00:00"
+  "calado": 11.4,
+  "ultimo_visto": "2026-12-22T20:34:22+00:00"
  },
  "ONE COMPETENCE": {
   "primer_eta_ais": "2026-12-02",

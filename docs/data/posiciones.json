@@ -376,12 +376,12 @@
  "MSC IDANIA": {
   "buque": "MSC IDANIA",
   "mmsi": "636023021",
-  "lat": 9.3756,
-  "lon": -79.8909,
+  "lat": -23.963,
+  "lon": -46.295,
   "sog": null,
   "cog": null,
   "nav": null,
-  "hora": "2026-11-25T03:00:06+00:00",
+  "hora": "2026-12-22T20:32:23+00:00",
   "fuente": "A"
  },
  "ONE COMPETENCE": {
