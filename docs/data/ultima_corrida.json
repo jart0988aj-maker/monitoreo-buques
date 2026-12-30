@@ -1,6 +1,6 @@
 {
- "inicio": "2026-12-30T11:45:22+00:00",
- "fin": "2026-12-30T11:45:37+00:00",
+ "inicio": "2026-12-30T19:24:42+00:00",
+ "fin": "2026-12-30T19:24:57+00:00",
  "duracion_s": 240,
  "mensajes": {
   "A": 0,
@@ -12,14 +12,14 @@
  "posiciones_nuevas": 0,
  "errores": [
   "A conexión (intento 1): gaierror(-5, 'No address associated with hostname')",
-  "C conexión (intento 1): gaierror(-5, 'No address associated with hostname')",
   "B conexión (intento 1): gaierror(-5, 'No address associated with hostname')",
-  "B conexión (intento 2): gaierror(-5, 'No address associated with hostname')",
-  "A conexión (intento 2): gaierror(-5, 'No address associated with hostname')",
+  "C conexión (intento 1): gaierror(-5, 'No address associated with hostname')",
   "C conexión (intento 2): gaierror(-5, 'No address associated with hostname')",
-  "B conexión (intento 3): gaierror(-5, 'No address associated with hostname')",
+  "A conexión (intento 2): gaierror(-5, 'No address associated with hostname')",
+  "B conexión (intento 2): gaierror(-5, 'No address associated with hostname')",
+  "A conexión (intento 3): gaierror(-5, 'No address associated with hostname')",
   "C conexión (intento 3): gaierror(-5, 'No address associated with hostname')",
-  "A conexión (intento 3): gaierror(-5, 'No address associated with hostname')"
+  "B conexión (intento 3): gaierror(-5, 'No address associated with hostname')"
  ],
  "cobertura": {}
 }
