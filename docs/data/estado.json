@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T19:44:23+00:00",
+ "generado": "2027-01-02T01:10:27+00:00",
  "hoy": "2027-01-01",
  "kpis": {
   "embarques_activos": 2,
@@ -103,8 +103,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2027-01-01T19:44:23+00:00",
-   "lecturas": 341,
+   "fecha": "2027-01-02T01:10:27+00:00",
+   "lecturas": 342,
    "lat": 19.06,
    "lon": -104.3
   },
@@ -113,8 +113,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2027-01-01T19:44:23+00:00",
-   "lecturas": 341,
+   "fecha": "2027-01-02T01:10:27+00:00",
+   "lecturas": 342,
    "lat": 17.93,
    "lon": -102.18
   },
@@ -123,8 +123,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2027-01-01T19:44:23+00:00",
-   "lecturas": 341,
+   "fecha": "2027-01-02T01:10:27+00:00",
+   "lecturas": 342,
    "lat": 30.63,
    "lon": 122.07
   },
@@ -133,8 +133,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2027-01-01T19:44:23+00:00",
-   "lecturas": 341,
+   "fecha": "2027-01-02T01:10:27+00:00",
+   "lecturas": 342,
    "lat": 29.93,
    "lon": 121.88
   },
@@ -143,8 +143,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2027-01-01T19:44:23+00:00",
-   "lecturas": 341,
+   "fecha": "2027-01-02T01:10:27+00:00",
+   "lecturas": 342,
    "lat": 22.57,
    "lon": 114.27
   },
@@ -153,8 +153,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2027-01-01T19:44:23+00:00",
-   "lecturas": 341,
+   "fecha": "2027-01-02T01:10:27+00:00",
+   "lecturas": 342,
    "lat": 36.02,
    "lon": 120.2
   },
@@ -163,8 +163,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2027-01-01T19:44:23+00:00",
-   "lecturas": 341,
+   "fecha": "2027-01-02T01:10:27+00:00",
+   "lecturas": 342,
    "lat": 34.74,
    "lon": 119.45
   },
@@ -173,8 +173,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2027-01-01T19:44:23+00:00",
-   "lecturas": 341,
+   "fecha": "2027-01-02T01:10:27+00:00",
+   "lecturas": 342,
    "lat": 35.08,
    "lon": 128.83
   },
@@ -183,8 +183,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2027-01-01T19:44:23+00:00",
-   "lecturas": 341,
+   "fecha": "2027-01-02T01:10:27+00:00",
+   "lecturas": 342,
    "lat": 25.15,
    "lon": 121.75
   },
@@ -193,8 +193,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2027-01-01T19:44:23+00:00",
-   "lecturas": 341,
+   "fecha": "2027-01-02T01:10:27+00:00",
+   "lecturas": 342,
    "lat": 22.56,
    "lon": 120.3
   },
@@ -203,8 +203,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2027-01-01T19:44:23+00:00",
-   "lecturas": 341,
+   "fecha": "2027-01-02T01:10:27+00:00",
+   "lecturas": 342,
    "lat": 10.45,
    "lon": 107.05
   },
@@ -213,8 +213,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2027-01-01T19:44:23+00:00",
-   "lecturas": 341,
+   "fecha": "2027-01-02T01:10:27+00:00",
+   "lecturas": 342,
    "lat": 20.75,
    "lon": 106.85
   },
@@ -223,8 +223,8 @@
    "fondeados": 0,
    "atracados": 0,
    "promedio_7d": 0.0,
-   "fecha": "2027-01-01T19:44:23+00:00",
-   "lecturas": 341,
+   "fecha": "2027-01-02T01:10:27+00:00",
+   "lecturas": 342,
    "lat": 1.26,
    "lon": 103.8
   }
@@ -1807,8 +1807,8 @@
   }
  },
  "ultima_corrida": {
-  "inicio": "2027-01-01T19:44:08+00:00",
-  "fin": "2027-01-01T19:44:23+00:00",
+  "inicio": "2027-01-02T01:10:12+00:00",
+  "fin": "2027-01-02T01:10:27+00:00",
   "duracion_s": 240,
   "mensajes": {
    "A": 0,
@@ -1820,14 +1820,14 @@
   "posiciones_nuevas": 0,
   "errores": [
    "A conexión (intento 1): gaierror(-5, 'No address associated with hostname')",
-   "B conexión (intento 1): gaierror(-5, 'No address associated with hostname')",
    "C conexión (intento 1): gaierror(-5, 'No address associated with hostname')",
+   "B conexión (intento 1): gaierror(-5, 'No address associated with hostname')",
    "B conexión (intento 2): gaierror(-5, 'No address associated with hostname')",
-   "C conexión (intento 2): gaierror(-5, 'No address associated with hostname')",
    "A conexión (intento 2): gaierror(-5, 'No address associated with hostname')",
-   "A conexión (intento 3): gaierror(-5, 'No address associated with hostname')",
+   "C conexión (intento 2): gaierror(-5, 'No address associated with hostname')",
+   "B conexión (intento 3): gaierror(-5, 'No address associated with hostname')",
    "C conexión (intento 3): gaierror(-5, 'No address associated with hostname')",
-   "B conexión (intento 3): gaierror(-5, 'No address associated with hostname')"
+   "A conexión (intento 3): gaierror(-5, 'No address associated with hostname')"
   ],
   "cobertura": {}
  }
